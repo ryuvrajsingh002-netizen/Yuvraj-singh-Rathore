@@ -1,4 +1,4 @@
-```tsx
+
 import { ProjectItem, ServiceItem, ProcessStep, StatItem, WhyItem, ToolItem } from '../types';
 
 export const PERSONAL_INFO = {
@@ -273,4 +273,4 @@ export const TOOLS_DATA: ToolItem[] = [
     iconName: "Monitor"
   }
 ];
-```
+
