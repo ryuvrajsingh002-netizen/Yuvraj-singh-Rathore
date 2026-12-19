@@ -1,3 +1,4 @@
+```tsx
 import { ProjectItem, ServiceItem, ProcessStep, StatItem, WhyItem, ToolItem } from '../types';
 
 export const PERSONAL_INFO = {
@@ -164,6 +165,17 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
     technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Product Showcase", "GitHub Pages"],
     highlights: ["Electronics Catalog Display", "Brand Filter Presentation", "Direct Sales Consultation"]
+  },
+  {
+    id: "dalok-interiors",
+    number: "05",
+    title: "DALOK INTERIORS",
+    category: "LUXURY INTERIOR DESIGN",
+    description: "Modern and luxury interior design website showcasing premium interior spaces, elegant design concepts and a professional digital presence for Dalok Interiors.",
+    liveUrl: "https://ryuvrajsingh002-netizen.github.io/Dalok-interiors/",
+    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "GitHub Pages"],
+    highlights: ["Premium Interior Design Showcase", "Modern Luxury Website Design", "Mobile-Responsive Layout"]
   }
 ];
 
@@ -261,3 +273,4 @@ export const TOOLS_DATA: ToolItem[] = [
     iconName: "Monitor"
   }
 ];
+```
