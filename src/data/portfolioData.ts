@@ -176,6 +176,17 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
     technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "GitHub Pages"],
     highlights: ["Premium Interior Design Showcase", "Modern Luxury Website Design", "Mobile-Responsive Layout"]
+  },
+    {
+    id: "mahadev-car-rental-jodhpur",
+    number: "06",
+    title: "MAHADEV CAR RENTAL JODHPUR",
+    category: "BUSINESS WEBSITE / CAR RENTAL",
+    description: "A premium and modern car rental website for Mahadev Car Rental, Jodhpur, featuring an attractive vehicle showcase, responsive design and convenient customer enquiry experience.",
+    liveUrl: "https://mahadev-car-rental-jodhpur.ai.studio/",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    technologies: ["React", "Modern UI/UX", "Responsive Design", "AI-Assisted Development"],
+    highlights: ["Premium Car Showcase", "Modern Responsive Interface", "Customer Enquiry Experience"]
   }
 ];
 
