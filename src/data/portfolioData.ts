@@ -133,8 +133,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     highlights: ["Interactive Fleet Showcase", "Instant WhatsApp Booking", "Mobile-Optimized Interface"]
   },
   {
-    {
-  id: "bhavika-healthcare-medical-store-banwarla",
+    id: "bhavika-healthcare-medical-store-banwarla",
   number: "02",
   title: "BHAVIKA HEALTHCARE & MEDICAL STORE",
   category: "HEALTHCARE / MEDICAL STORE WEBSITE",
