@@ -184,7 +184,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     title: "DALOK INTERIORS",
     category: "LUXURY INTERIOR DESIGN",
     description: "Modern and luxury interior design website showcasing premium interior spaces, elegant design concepts and a professional digital presence for Dalok Interiors.",
-    liveUrl: "https://ryuvrajsingh002-netizen.github.io/Dalok-interiors/",
+    liveUrl: "https://interiorstudio-6693.ai.studio/",
     image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
     technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "GitHub Pages"],
     highlights: ["Premium Interior Design Showcase", "Modern Luxury Website Design", "Mobile-Responsive Layout"]
