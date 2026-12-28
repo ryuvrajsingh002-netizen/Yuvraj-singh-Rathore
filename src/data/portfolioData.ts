@@ -133,16 +133,30 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     highlights: ["Interactive Fleet Showcase", "Instant WhatsApp Booking", "Mobile-Optimized Interface"]
   },
   {
-    id: "bhavika-medical",
-    number: "02",
-    title: "BHAVIKA HEALTHCARE MEDICAL STORE",
-    category: "BUSINESS WEBSITE / LOCAL BUSINESS",
-    description: "Professional local medical store website with business information, services, medicine categories, appointment/contact functionality and direct WhatsApp communication.",
-    liveUrl: "https://ryuvrajsingh002-netizen.github.io/bhavika-medical-store/",
-    image: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1200&q=80",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "WhatsApp Integration", "GitHub Pages"],
-    highlights: ["Category-Wise Medicine Catalog", "Direct Prescription Inquiry", "Emergency Call Integration"]
-  },
+    {
+  id: "bhavika-healthcare-medical-store-banwarla",
+  number: "02",
+  title: "BHAVIKA HEALTHCARE & MEDICAL STORE",
+  category: "HEALTHCARE / MEDICAL STORE WEBSITE",
+  description: "A modern and responsive healthcare website developed for Bhavika Healthcare & Medical Store, Banwarla, Rajasthan. Designed to showcase healthcare services, medical store information and provide customers with easy access to business details and direct communication.",
+  liveUrl: "https://ryuvrajsingh002-netizen.github.io/bhavika-medical-store-banwarla/",
+  image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Responsive Design",
+    "Healthcare UI/UX",
+    "WhatsApp Integration",
+    "GitHub Pages"
+  ],
+  highlights: [
+    "Healthcare & Medical Store Information",
+    "Modern Healthcare Website Design",
+    "Mobile-Responsive Interface",
+    "Direct Customer Communication"
+  ]
+},
   {
     id: "krishi-farm",
     number: "03",
